@@ -1,0 +1,24 @@
+{
+  // HTTP 응답 코드와 헤더는 Lambda 프록시 통합 형식을 따름
+  "statusCode": 200,
+  "headers": {
+    // 응답 본문이 JSON임을 명시
+    "Content-Type": "application/json",
+    // CORS 허용 도메인 (필요 시 수정)
+    "Access-Control-Allow-Origin": "*"
+  },
+  "body": {
+    // quiz_user 테이블의 고유 ID
+    "id": 123,
+    // Cognito에서 조회한 사용자의 이메일 (소문자 정규화)
+    "email": "user@example.com",
+    // 사용자가 북마크한 문제 ID 목록 (오름차순)
+    "bookmarked_question_ids": [
+      12,
+      45,
+      301
+    ],
+    // 이번 호출에서 사용자가 새로 생성됐는지 여부 (없으면 false)
+    "created": false
+  }
+}
