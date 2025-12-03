@@ -1,0 +1,12 @@
+ext {
+    awsSdkVersion = '2.38.2'
+}
+
+subprojects {
+    apply plugin: 'java'
+
+    dependencies {
+        // 공통 BOM 선언
+        implementation platform("software.amazon.awssdk:bom:${awsSdkVersion}")
+    }
+}

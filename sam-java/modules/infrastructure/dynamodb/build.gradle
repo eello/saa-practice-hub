@@ -1,0 +1,6 @@
+dependencies {
+    implementation 'software.amazon.awssdk:dynamodb'
+    implementation 'software.amazon.awssdk:dynamodb-enhanced'
+
+    implementation 'com.fasterxml.jackson.core:jackson-databind:2.20.0'
+}

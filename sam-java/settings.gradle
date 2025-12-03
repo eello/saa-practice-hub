@@ -1,0 +1,17 @@
+rootProject.name = "sph-serverless"
+
+include(
+        "modules:common-model",
+        "modules:application",
+
+        "modules:infrastructure:s3",
+        "modules:infrastructure:cognito",
+        "modules:infrastructure:dynamodb",
+
+        "functions:get-quiz",
+        "functions:toggle-bookmark",
+        "functions:get-user-info",
+        "functions:auth-token",
+
+        "functions:lambda-common"
+)

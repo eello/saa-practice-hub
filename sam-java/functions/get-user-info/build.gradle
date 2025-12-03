@@ -1,0 +1,5 @@
+dependencies {
+    implementation project(":modules:application")
+    implementation project(":modules:infrastructure:cognito")
+    implementation project(":modules:infrastructure:dynamodb")
+}

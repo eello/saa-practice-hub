@@ -1,0 +1,14 @@
+subprojects {
+    apply plugin: 'java'
+
+    dependencies {
+        if (project.path.startsWith(":functions:") && project.name != "lambda-common") {
+            implementation project(":functions:lambda-common")
+        }
+
+        implementation 'com.amazonaws:aws-lambda-java-core:1.2.2'
+        implementation 'com.amazonaws:aws-lambda-java-events:3.11.0'
+
+        implementation 'com.fasterxml.jackson.core:jackson-databind:2.20.0'
+    }
+}

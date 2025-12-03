@@ -1,0 +1,7 @@
+dependencies {
+    implementation project(":modules:common-model")
+
+    implementation 'software.amazon.awssdk:cognitoidentityprovider'
+
+    implementation 'com.fasterxml.jackson.core:jackson-databind:2.20.0'
+}
